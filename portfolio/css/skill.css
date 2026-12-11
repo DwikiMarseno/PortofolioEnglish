@@ -1,0 +1,48 @@
+/* ---------- Skill ---------- */
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.skill-card { padding: 24px 26px 26px; }
+.skill-top { display: flex; align-items: center; gap: 14px; }
+.skill-top svg { flex: none; width: 38px; height: 38px; }
+.skill-top h3 { font-size: 1rem; font-weight: 600; }
+.skill-pct {
+  margin: 6px 0 6px;
+  text-align: right;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.bar { height: 8px; border-radius: 8px; background: #e3ecfb; overflow: hidden; }
+.bar i {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #3b6cf0, #2f6df0);
+  transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+}
+.in .bar i { width: var(--w); }
+.skill-desc {
+  margin-top: 18px;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.tools-title { margin: 44px 0 16px; font-size: 1rem; font-weight: 600; }
+.tools { display: flex; flex-wrap: wrap; gap: 14px; }
+.tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--white);
+  box-shadow: 0 6px 20px rgba(16, 24, 43, 0.06);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.tool svg { width: 20px; height: 20px; flex: none; }

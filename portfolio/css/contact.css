@@ -1,0 +1,28 @@
+/* ---------- Contact ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+.contact-grid .about-list { margin-top: 32px; }
+.contact-form { padding: 32px; display: grid; gap: 18px; }
+.field label { display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 8px; }
+.field input, .field textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid #d6deed;
+  border-radius: 14px;
+  background: var(--white);
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.field textarea { min-height: 130px; resize: vertical; }
+.field input:focus, .field textarea:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+.contact-form .btn { justify-self: start; border: 1px solid var(--blue); }
